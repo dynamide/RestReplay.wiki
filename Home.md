@@ -1,3 +1,6 @@
+Documentation
+---------------
+Read the latest [documentation](http://dynamide.org/RestReplay/doc/)
 
 News
 ---------------
