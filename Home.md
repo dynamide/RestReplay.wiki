@@ -1,9 +1,5 @@
-Home Page
----------------
-Visit [dynamide.org/RestReplay](http://dynamide.org/RestReplay/)
+Home Page: [dynamide.org/RestReplay](http://dynamide.org/RestReplay/)
 
-Documentation
----------------
 Read the latest [documentation](http://dynamide.org/RestReplay/doc/RestReplay.html)
 
 News
