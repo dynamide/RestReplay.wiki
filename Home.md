@@ -7,3 +7,6 @@ News
 ( Commit messages are now all logged to [CHANGES.md](https://github.com/dynamide/RestReplay/blob/master/CHANGES.md) )
 
 2015-02-27   RestReplay now handles imports, so that a testGroup can import ServiceResult objects from another testGroup.  The imported test must have been run, otherwise the importing testGroup will receive an error and be skipped.  Thus, the imports are guaranteed to be available if you import them in your testGroup.  This means you can have one group to create some resources on a remote server via REST, another to test those resources, and a third group to tear down the resources.  The imports can reference any control file, testGroup, and testID.  In the master, ensure that all the testGroups are called in the correct order.
+
+2015-02-28  RestReplay now outputs a database of all the ServiceResult objects, if you set the RunOption outputServiceResultDB to "true".  The database is a directory of directories of flat JSON files, one per test.  The directory structure matches the controlFile/testGroup/test structure of your test directory.  There are templates to work with these JSON files to jQuery them into HTML reports, but this is experimental.  For now, these JSON objects can be used to archive the results and do any Javascript-based manipulation, analytics, or reporting against these raw and calculated data.
+
